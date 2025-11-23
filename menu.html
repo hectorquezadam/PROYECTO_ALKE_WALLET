@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Alke Wallet - Menú</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        body {
+            background-color: #f2f2f2;
+            padding: 40px;
+        }
+
+        .menu-container {
+            max-width: 500px;
+            margin: 0 auto;
+            display: none; /* Para animación */
+        }
+
+        .card-balance {
+            background: #007bff;
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .btn-menu {
+            width: 100%;
+            margin-top: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container" id="menuBox">
+
+        <h3 class="text-center mb-4">Bienvenido, <span id="usernameDisplay"></span></h3>
+
+        <!-- Tarjeta de saldo -->
+        <div class="card-balance">
+            <h4>Saldo Disponible</h4>
+            <h2 id="balanceAmount">$0</h2>
+        </div>
+
+        <!-- Botones -->
+        <a href="deposit.html" class="btn btn-primary btn-menu">Depositar</a>
+        <a href="sendmoney.html" class="btn btn-success btn-menu">Enviar Dinero</a>
+        <a href="transactions.html" class="btn btn-dark btn-menu">Últimos Movimientos</a>
+
+        <!-- boton cierre -->
+        <button id="logoutBtn" class="btn btn-danger btn-menu">Cerrar Sesión</button>
+    </div>
+
+    <script src="./script_menu.js"></script>
+</body>
+</html>

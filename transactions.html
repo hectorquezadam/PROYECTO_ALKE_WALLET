@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Últimos Movimientos - Alke Wallet</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #f4f4f4;
+            padding: 30px;
+        }
+        .container-trans {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .card-move {
+            background: #fff;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 7px rgba(0,0,0,0.1);
+        }
+        .type {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .date {
+            font-size: 0.85em;
+            color: gray;
+        }
+        .amount-pos {
+            color: green;
+            font-weight: bold;
+        }
+        .amount-neg {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container-trans">
+
+        <h3 class="text-center mb-4">Últimos Movimientos</h3>
+
+        <div id="listMoves"></div>
+
+        <a href="menu.html" class="btn btn-secondary btn-block mt-4">Volver al Menú</a>
+
+    </div>
+
+    <script src="./script_transactions.js"></script>
+
+</body>
+</html>

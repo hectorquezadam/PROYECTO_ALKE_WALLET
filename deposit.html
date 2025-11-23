@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Wallet - Depositar</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <style>
+    body { padding: 20px; }
+    .container {
+      max-width: 400px;
+      margin: 0 auto;
+      background-color: bisque;
+    }
+  </style>
+</head>
+<body>
+  <div class="container border p-5 rounded bg-light">
+    <h2>Depositar</h2>
+
+    <!-- FORMULARIO -->
+    <form id="depositForm">
+      <div class="form-group">
+
+        <!-- CAMPO DEL SCRIPT -->
+        <label for="currentBalance">Saldo Actual:</label>
+        <input type="number" class="form-control" id="currentBalance" readonly>
+
+        <label for="depositAmount" class="mt-3">Monto a depositar:</label>
+        <input type="number" class="form-control" id="depositAmount" placeholder="Ingrese monto">
+      </div>
+
+      <button type="submit" class="btn btn-primary mt-3">Realizar depósito</button>
+    </form>
+
+    <a href="menu.html" class="btn btn-secondary mt-3">Volver al Menú Principal</a>
+  </div>
+
+  <script src="./script_deposit.js"></script>
+</body>
+</html>
